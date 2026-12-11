@@ -1,0 +1,16 @@
+[general]
+name=LandTrendr Events Preview
+qgisMinimumVersion=3.44
+description=Segment annual spectral index rasters and map the strongest gain or loss.
+version=0.1.1
+author=Duixiansheng
+email=yuzh27@outlook.com
+about=Offline LandTrendr processing for annual index GeoTIFFs. Segmentation requires NumPy, GDAL and SciPy in QGIS Python. Event extraction requires NumPy and GDAL.
+category=Raster
+experimental=True
+hasProcessingProvider=yes
+changelog=0.1.1 preserves observation order in regression and reuses unchanged interval scores.
+homepage=https://github.com/Duixiansheng/landtrendr-events-qgis
+repository=https://github.com/Duixiansheng/landtrendr-events-qgis
+tracker=https://github.com/Duixiansheng/landtrendr-events-qgis/issues
+
